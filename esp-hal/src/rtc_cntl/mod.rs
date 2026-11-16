@@ -129,6 +129,9 @@ use crate::{
 #[cfg(sleep_driver_supported)]
 pub mod sleep;
 
+#[cfg(esp32c6)]
+pub mod brownout;
+
 #[cfg_attr(esp32, path = "rtc/esp32.rs")]
 #[cfg_attr(esp32c2, path = "rtc/esp32c2.rs")]
 #[cfg_attr(esp32c3, path = "rtc/esp32c3.rs")]

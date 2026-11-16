@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `rtc_cntl::brownout` (ESP32-C6): configure the brownout detector's mode0 threshold and reset level, and disarm the bootloader-armed mode1 chip reset.
+
 
 ### Changed
 
